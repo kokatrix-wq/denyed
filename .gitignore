@@ -1,0 +1,36 @@
+# Donnees personnelles locales (session Discord, cookies, cache Chromium, config, logs)
+data/
+
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+
+# Livrables de release et artefacts de build
+release/
+dist/
+build/
+*.zip
+
+# Cache et artefacts Python / outils de test et d'analyse
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Journaux, sauvegardes et fichiers temporaires
+*.log
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Prompts locaux et sauvegardes hors projet
+PROMPT_TRAYCER*.md
+_backups*/
+
+# Environnements IDE locaux
+.vscode/
+.idea/
