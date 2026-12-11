@@ -1,0 +1,20 @@
+{
+  "name": "denyed-desktop",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "tauri": "tauri",
+    "test:browser": "node --test tests/bridge-browser.test.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.13.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Mouvement réduit
+ * @author DENYED
+ * @version 1.0.0
+ * @description Réduit les animations CSS et le défilement animé autour des messages.
+ */
+[id^="chat-messages"] *,
+[id^="chat-messages"] *::before,
+[id^="chat-messages"] *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

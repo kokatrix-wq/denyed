@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reload-themes"
+description = "Enables the reload_themes command without any pre-configured scope."
+commands.allow = ["reload_themes"]
+
+[[permission]]
+identifier = "deny-reload-themes"
+description = "Denies the reload_themes command without any pre-configured scope."
+commands.deny = ["reload_themes"]

@@ -1,0 +1,19 @@
+{
+  "identifier": "settings",
+  "description": "Local settings editor",
+  "windows": [
+    "settings"
+  ],
+  "permissions": [
+    "allow-get-config",
+    "allow-set-config",
+    "allow-list-themes",
+    "allow-open-themes-folder",
+    "allow-reload-themes",
+    "allow-get-privacy-stats",
+    "allow-clear-logs",
+    "allow-get-voice-state",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten"
+  ]
+}

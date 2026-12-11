@@ -1,0 +1,18 @@
+/**
+ * @name Minuit
+ * @author DENYED
+ * @version 1.0.0
+ * @description Palette bleu nuit pour le mode sombre de Discord.
+ */
+.theme-dark {
+  --background-primary: #181c2b;
+  --background-secondary: #141725;
+  --background-secondary-alt: #111421;
+  --background-tertiary: #0e111c;
+  --background-floating: #232940;
+  --background-base-lowest: #0e111c;
+  --background-base-lower: #141725;
+  --background-base-low: #181c2b;
+  --chat-background-default: #181c2b;
+  --channeltextarea-background: #242a40;
+}

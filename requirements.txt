@@ -1,7 +1,0 @@
-# QtWebEngine is distributed separately with Qt 6.12.
-PySide6==6.12.0
-PySide6-WebEngine==6.12.0.140
-pycaw==20260927
-comtypes==1.5.0
-psutil==7.2.2
-pynput==1.8.2

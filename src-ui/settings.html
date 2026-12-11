@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>DENYED — Paramètres</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="settings.js"></script>
+  </head>
+  <body class="settings-page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <div><strong>DENYED</strong><small>PARAMÈTRES</small></div>
+      </div>
+      <span class="save-state" id="save-state" role="status" aria-live="polite"
+        >Chargement…</span
+      >
+    </header>
+    <main class="settings-layout">
+      <nav
+        class="side-nav"
+        role="tablist"
+        aria-label="Sections des paramètres"
+        aria-orientation="vertical"
+      >
+        <button
+          id="tab-general"
+          role="tab"
+          aria-selected="true"
+          aria-controls="panel-general"
+          tabindex="0"
+        >
+          Général
+        </button>
+        <button
+          id="tab-voice"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-voice"
+          tabindex="-1"
+        >
+          Vocal
+        </button>
+        <button
+          id="tab-themes"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-themes"
+          tabindex="-1"
+        >
+          Thèmes
+        </button>
+        <button
+          id="tab-modules"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-modules"
+          tabindex="-1"
+        >
+          Modules
+        </button>
+        <button
+          id="tab-privacy"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-privacy"
+          tabindex="-1"
+        >
+          Confidentialité
+        </button>
+      </nav>
+      <div class="content">
+        <div
+          id="panel-general"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-general"
+          tabindex="0"
+        >
+          <section id="general" class="panel">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">APPLICATION</p>
+                <h1>Général</h1>
+              </div>
+            </div>
+            <div class="field-row">
+              <div>
+                <label for="channel">Canal de mise à jour</label>
+                <p>La version du client à utiliser.</p>
+              </div>
+              <select id="channel">
+                <option value="stable">Stable</option>
+                <option value="ptb">PTB</option>
+                <option value="canary">Canary</option>
+              </select>
+            </div>
+            <label class="toggle-row"
+              ><span
+                ><b>Démarrer avec Windows</b
+                ><small>Lancer DENYED à l’ouverture de session.</small></span
+              ><input id="startWithWindows" type="checkbox" /><i
+                aria-hidden="true"
+              ></i
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><b>Réduire dans la zone de notification</b
+                ><small
+                  >Garder l’application active lors de la fermeture.</small
+                ></span
+              ><input id="closeToTray" type="checkbox" /><i
+                aria-hidden="true"
+              ></i
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><b>Mode portable</b
+                ><small
+                  >Conserver les données avec l’application. Redémarrage
+                  requis.</small
+                ></span
+              ><input id="portable" type="checkbox" /><i aria-hidden="true"></i
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><b>Accélération GPU</b
+                ><small
+                  >Redémarrage requis pour appliquer la modification.</small
+                ></span
+              ><input id="gpu" type="checkbox" /><i aria-hidden="true"></i
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><b>Rich Presence</b
+                ><small
+                  >Partager votre activité Discord. Redémarrage requis.</small
+                ></span
+              ><input id="rpc" type="checkbox" /><i aria-hidden="true"></i
+            ></label>
+          </section>
+        </div>
+        <section
+          id="panel-voice"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-voice"
+          tabindex="0"
+          hidden
+        >
+          <section id="voice" class="panel">
+            <p class="eyebrow">CONTRÔLES</p>
+            <h2>Voix et raccourcis</h2>
+            <div class="field-row">
+              <div>
+                <label for="voiceMode">Mode vocal</label>
+                <p>Choisissez le comportement du raccourci vocal.</p>
+              </div>
+              <select id="voiceMode">
+                <option value="free">Libre</option>
+                <option value="ptt">Push to talk</option>
+                <option value="ptm">Push to mute</option>
+              </select>
+            </div>
+            <div class="hotkeys">
+              <label for="hotkey-ptt">Push to talk</label
+              ><input
+                id="hotkey-ptt"
+                placeholder="Mouse4"
+                autocomplete="off"
+              /><label for="hotkey-ptm">Push to mute</label
+              ><input
+                id="hotkey-ptm"
+                placeholder="Mouse5"
+                autocomplete="off"
+              /><label for="hotkey-mute">Couper le micro</label
+              ><input
+                id="hotkey-mute"
+                placeholder="F9"
+                autocomplete="off"
+              /><label for="hotkey-deafen">Couper le son</label
+              ><input id="hotkey-deafen" placeholder="F10" autocomplete="off" />
+            </div>
+            <div class="field-row">
+              <div>
+                <label for="releaseDelayMs">Délai de relâchement</label>
+                <p>Temps avant de désactiver le push to talk.</p>
+              </div>
+              <div class="range-wrap">
+                <input
+                  id="releaseDelayMs"
+                  type="range"
+                  min="0"
+                  max="1000"
+                  step="10"
+                /><output id="release-output" for="releaseDelayMs"
+                  >150 ms</output
+                >
+              </div>
+            </div>
+          </section>
+        </section>
+        <section
+          id="panel-privacy"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-privacy"
+          tabindex="0"
+          hidden
+        >
+          <section id="privacy" class="panel">
+            <p class="eyebrow">PROTECTION</p>
+            <h2>Confidentialité</h2>
+            <label class="toggle-row"
+              ><span
+                ><b>Anti-télémétrie</b
+                ><small
+                  >Bloquer les requêtes de télémétrie détectées.</small
+                ></span
+              ><input id="antiTelemetry" type="checkbox" /><i
+                aria-hidden="true"
+              ></i
+            ></label>
+            <div class="field-row">
+              <div>
+                <b>Requêtes bloquées</b>
+                <p id="blocked-count">Chargement des statistiques…</p>
+              </div>
+              <button id="clear-logs" class="button secondary">
+                Effacer les journaux
+              </button>
+            </div>
+          </section>
+        </section>
+        <section
+          id="panel-themes"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-themes"
+          tabindex="0"
+          hidden
+        >
+          <section id="appearance" class="panel">
+            <p class="eyebrow">PERSONNALISATION</p>
+            <h2>Thèmes</h2>
+            <p class="muted section-hint">
+              Un seul thème peut être actif à la fois.
+            </p>
+            <div
+              id="themes-list"
+              class="theme-list"
+              role="radiogroup"
+              aria-label="Thème actif"
+            >
+              <p class="muted">Chargement des thèmes…</p>
+            </div>
+            <div class="subsection-divider">
+              <p class="eyebrow">EXTENSIONS CSS</p>
+              <h3>Options cumulables</h3>
+              <p class="muted section-hint">
+                Cumulables avec n’importe quel thème (comme Mouvement réduit).
+              </p>
+              <div id="extensions-list" class="theme-list"></div>
+            </div>
+            <div class="subsection-divider">
+              <p class="eyebrow">CSS PERSONNALISÉ</p>
+              <textarea
+                id="quickCss"
+                class="quick-css"
+                rows="5"
+                spellcheck="false"
+                aria-label="CSS personnalisé"
+                placeholder="/* CSS personnalisé */"
+              ></textarea>
+            </div>
+            <div class="button-row">
+              <button id="open-themes" class="button secondary">
+                Ouvrir le dossier des thèmes</button
+              ><button id="reload-themes" class="button secondary">
+                Recharger les thèmes
+              </button>
+            </div>
+          </section>
+        </section>
+        <section
+          id="panel-modules"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-modules"
+          tabindex="0"
+          hidden
+        >
+          <section id="overlay-section" class="panel">
+            <p class="eyebrow">EN JEU</p>
+            <h2>Overlay</h2>
+            <label class="toggle-row"
+              ><span
+                ><b>Activer l’overlay</b
+                ><small
+                  >Afficher les contrôles DENYED par-dessus le jeu.</small
+                ></span
+              ><input id="overlay-enabled" type="checkbox" /><i
+                aria-hidden="true"
+              ></i></label
+            ><label class="toggle-row"
+              ><span
+                ><b>Verrouiller la position</b
+                ><small>Empêcher le déplacement de l’overlay.</small></span
+              ><input id="overlay-locked" type="checkbox" /><i
+                aria-hidden="true"
+              ></i
+            ></label>
+            <div class="field-row">
+              <div><label for="overlay-opacity">Opacité</label></div>
+              <div class="range-wrap">
+                <input
+                  id="overlay-opacity"
+                  type="range"
+                  min="0.2"
+                  max="1"
+                  step="0.05"
+                /><output id="opacity-output">85 %</output>
+              </div>
+            </div>
+            <div class="field-row">
+              <div><label for="overlay-scale">Taille</label></div>
+              <div class="range-wrap">
+                <input
+                  id="overlay-scale"
+                  type="range"
+                  min="0.7"
+                  max="1.5"
+                  step="0.05"
+                /><output id="scale-output">100 %</output>
+              </div>
+            </div>
+          </section>
+          <section id="modules-section" class="panel">
+            <p class="eyebrow">MODULES</p>
+            <h2>Modules</h2>
+            <div id="modules-list" class="module-list"></div>
+          </section>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

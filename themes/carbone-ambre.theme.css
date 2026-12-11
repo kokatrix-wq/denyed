@@ -1,0 +1,96 @@
+/**
+ * @name Carbone Ambre
+ * @author DENYED
+ * @version 1.0.0
+ * @description Charbon mat chaleureux rehaussé d’accents ambre doré, inspiré de Gruvbox Dark.
+ */
+
+.theme-dark,
+.theme-darker,
+.theme-midnight {
+  /* Surfaces charbon chaud */
+  --background-base-lowest: #110f0d;
+  --background-base-lower: #181512;
+  --background-base-low: #1f1b17;
+  --background-surface-high: #27221d;
+  --background-surface-higher: #302923;
+  --background-surface-highest: #3a322a;
+
+  --background-primary: #1f1b17;
+  --background-secondary: #181512;
+  --background-secondary-alt: #14120f;
+  --background-tertiary: #110f0d;
+  --background-floating: #27221d;
+  --background-accent: #422b0e;
+
+  --chat-background: #1f1b17;
+  --chat-background-default: #1f1b17;
+  --home-background: #181512;
+  --card-background-default: #26211c;
+  --modal-background: #1f1b17;
+  --modal-footer-background: #181512;
+  --input-background-default: #151210;
+  --channeltextarea-background: #2b251f;
+
+  /* États et bordures ambrées */
+  --background-mod-subtle: rgba(245, 158, 11, 0.07);
+  --background-mod-normal: rgba(245, 158, 11, 0.13);
+  --background-mod-strong: rgba(245, 158, 11, 0.2);
+  --background-mod-muted: rgba(243, 237, 226, 0.05);
+  --background-modifier-hover: rgba(245, 158, 11, 0.09);
+  --background-modifier-active: rgba(245, 158, 11, 0.15);
+  --background-modifier-selected: rgba(245, 158, 11, 0.2);
+  --background-modifier-accent: rgba(245, 158, 11, 0.16);
+  --border-faint: rgba(243, 237, 226, 0.06);
+  --border-subtle: rgba(245, 158, 11, 0.13);
+  --border-normal: rgba(245, 158, 11, 0.24);
+
+  /* Textes parchemin chaleureux */
+  --text-strong: #faf5eb;
+  --text-default: #efe7d8;
+  --text-normal: #efe7d8;
+  --text-subtle: #bcae98;
+  --text-muted: #8f826f;
+  --text-brand: #fbbf24;
+  --text-link: #fcd34d;
+  --channels-default: #b0a28d;
+  --channel-icon: #928471;
+  --interactive-text-default: #bcae98;
+  --interactive-text-hover: #faf5eb;
+  --interactive-text-active: #fbbf24;
+  --interactive-icon-default: #bcae98;
+  --interactive-icon-hover: #faf5eb;
+  --interactive-icon-active: #fbbf24;
+  --interactive-normal: #bcae98;
+  --interactive-hover: #faf5eb;
+  --interactive-active: #fbbf24;
+  --interactive-muted: #615749;
+  --interactive-background-hover: rgba(245, 158, 11, 0.1);
+  --interactive-background-active: rgba(245, 158, 11, 0.17);
+  --interactive-background-selected: rgba(245, 158, 11, 0.22);
+
+  /* Accentuation Ambre */
+  --brand-500: #d97706;
+  --brand-560: #b45309;
+  --brand-600: #92400e;
+  --bg-brand: #d97706;
+  --interactive-accent-background-hover: #f59e0b;
+  --interactive-accent-background-selected: #d97706;
+  --interactive-accent-background-active: #b45309;
+
+  /* Mentions */
+  --mention-background: rgba(245, 158, 11, 0.2);
+  --mention-foreground: #fcd34d;
+  --background-mentioned: rgba(245, 158, 11, 0.12);
+  --background-mentioned-hover: rgba(245, 158, 11, 0.18);
+  --message-highlight-background-default: rgba(245, 158, 11, 0.14);
+  --message-highlight-background-hover: rgba(245, 158, 11, 0.2);
+
+  /* Barres de défilement */
+  --scrollbar-auto-thumb: #4a3f34;
+  --scrollbar-auto-track: transparent;
+  --scrollbar-auto-scrollbar-color-thumb: #4a3f34;
+  --scrollbar-auto-scrollbar-color-track: #181512;
+  --scrollbar-thin-thumb: #4a3f34;
+  --scrollbar-thin-track: transparent;
+}

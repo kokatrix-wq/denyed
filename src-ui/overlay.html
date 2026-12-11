@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>DENYED — Overlay</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="overlay.js"></script>
+  </head>
+  <body class="overlay-page">
+    <main
+      class="overlay-card"
+      id="overlay-card"
+      aria-label="Contrôles vocaux DENYED"
+    >
+      <header class="overlay-title">
+        <span class="brand-mark" aria-hidden="true">D</span
+        ><strong>DENYED</strong
+        ><span id="voice-mode" class="mode-tag">VOIX</span>
+      </header>
+      <div
+        class="voice-status"
+        id="voice-status"
+        role="status"
+        aria-live="polite"
+      >
+        <span class="status-dot" aria-hidden="true"></span
+        ><span id="status-text">Prêt</span>
+      </div>
+      <div class="overlay-actions">
+        <button
+          id="mute-button"
+          class="overlay-button"
+          type="button"
+          aria-pressed="false"
+        >
+          <span aria-hidden="true">♫</span><span>Micro</span></button
+        ><button
+          id="deafen-button"
+          class="overlay-button"
+          type="button"
+          aria-pressed="false"
+        >
+          <span aria-hidden="true">◖</span><span>Son</span>
+        </button>
+      </div>
+      <div class="ptt-indicator" id="ptt-indicator" hidden>
+        MAINTENEZ LE RACCOURCI
+      </div>
+    </main>
+  </body>
+</html>

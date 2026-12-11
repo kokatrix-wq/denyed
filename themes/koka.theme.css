@@ -1,0 +1,447 @@
+/**
+ * @name kOka
+ * @author kOka
+ * @version 1.2.1
+ * @description Fond noir profond aux halos ambiants de baLance (balanceapp.fr), barre des serveurs à grille discrète bleu→vert façon Slopstrap, accents émeraude, salons non lus, catégories et rôles mis en valeur, surbrillance lumineuse des mentions et réponses.
+ */
+
+.theme-dark,
+.theme-darker,
+.theme-midnight {
+  /* Couleurs émeraude baLance */
+  --koka-emerald: #00d294;
+  --koka-emerald-primary: #00c37b;
+  --koka-emerald-hover: #5ee9b5;
+  --koka-unread: #38ff8c;
+  --koka-unread-hover: #80ffb6;
+
+  /* Fond noir profond + halos discrets identiques à balanceapp.fr
+     (haut-gauche violet/indigo, haut-droite cyan/ciel, bas-centre émeraude/indigo) */
+  --koka-ambient-bg:
+    radial-gradient(
+      ellipse 48% 46% at 18% 6%,
+      rgba(124, 58, 237, 0.22) 0%,
+      rgba(99, 102, 241, 0.1) 42%,
+      rgba(99, 102, 241, 0.025) 68%,
+      transparent 84%
+    ),
+    radial-gradient(
+      ellipse 48% 46% at 84% 11%,
+      rgba(14, 165, 233, 0.17) 0%,
+      rgba(56, 189, 248, 0.08) 45%,
+      rgba(56, 189, 248, 0.02) 70%,
+      transparent 85%
+    ),
+    radial-gradient(
+      ellipse 44% 38% at 48% 98%,
+      rgba(16, 185, 129, 0.13) 0%,
+      rgba(99, 102, 241, 0.06) 45%,
+      rgba(16, 185, 129, 0.015) 70%,
+      transparent 85%
+    ),
+    #050706;
+
+  /* Surfaces principales (noir profond baLance) */
+  --background-base-lowest: #050706;
+  --background-base-lower: #080b09;
+  --background-base-low: #0c100e;
+  --background-surface-high: #111613;
+  --background-surface-higher: #161c18;
+  --background-surface-highest: #1d2520;
+
+  --background-primary: #060807;
+  --background-secondary: #080b09;
+  --background-secondary-alt: #050706;
+  --background-tertiary: #040605;
+  --background-floating: #0d120f;
+  --background-accent: #0f301f;
+
+  --app-frame-background: rgba(5, 7, 6, 0.28);
+  --background-gradient-app-frame: var(--koka-ambient-bg);
+  --background-gradient-chat: transparent;
+  --background-gradient-high: rgba(5, 7, 6, 0.34);
+  --background-gradient-lower: #080b09;
+  --background-gradient-low: rgba(8, 11, 9, 0.94);
+  --background-gradient-highest: rgba(12, 16, 14, 0.9);
+
+  --chat-background: #050706;
+  --chat-background-default: #0b0f0d;
+  --home-background: #050706;
+  --card-background-default: #0d120f;
+  --modal-background: #0a0e0c;
+  --modal-footer-background: #060807;
+  --input-background-default: #090c0a;
+  --channeltextarea-background: #0e1310;
+
+  /* États et bordures subtilement teintés émeraude */
+  --background-mod-subtle: rgba(0, 210, 148, 0.06);
+  --background-mod-normal: rgba(0, 210, 148, 0.11);
+  --background-mod-strong: rgba(0, 210, 148, 0.18);
+  --background-mod-muted: rgba(255, 255, 255, 0.05);
+  --background-modifier-hover: rgba(0, 210, 148, 0.08);
+  --background-modifier-active: rgba(0, 210, 148, 0.14);
+  --background-modifier-selected: rgba(0, 195, 123, 0.2);
+  --background-modifier-accent: rgba(0, 210, 148, 0.16);
+  --border-faint: rgba(255, 255, 255, 0.05);
+  --border-subtle: rgba(0, 210, 148, 0.13);
+  --border-normal: rgba(0, 210, 148, 0.24);
+
+  /* Textes et éléments interactifs */
+  --text-strong: #f5f5f5;
+  --text-default: #e6ebe8;
+  --text-normal: #e6ebe8;
+  --text-subtle: #a0a7a2;
+  --text-muted: #758079;
+  --text-brand: #00d294;
+  --text-link: #5ee9b5;
+  --channels-default: #8f9b94;
+  --channel-icon: #758079;
+  --interactive-text-default: #a0a7a2;
+  --interactive-text-hover: #f5f5f5;
+  --interactive-text-active: #00d294;
+  --interactive-icon-default: #a0a7a2;
+  --interactive-icon-hover: #f5f5f5;
+  --interactive-icon-active: #00d294;
+  --interactive-normal: #a0a7a2;
+  --interactive-hover: #f5f5f5;
+  --interactive-active: #00d294;
+  --interactive-muted: #4b554f;
+  --interactive-background-hover: rgba(0, 210, 148, 0.09);
+  --interactive-background-active: rgba(0, 195, 123, 0.16);
+  --interactive-background-selected: rgba(0, 195, 123, 0.2);
+
+  /* Couleur d'accentuation baLance (#00c37b / #00d294) */
+  --brand-500: #00c37b;
+  --brand-560: #00a86b;
+  --brand-600: #008f5a;
+  --bg-brand: #00c37b;
+  --interactive-accent-background-hover: #00c37b;
+  --interactive-accent-background-selected: #00bb7f;
+  --interactive-accent-background-active: #009767;
+
+  /* Mentions et surlignages */
+  --mention-background: rgba(0, 195, 123, 0.22);
+  --mention-foreground: #5ee9b5;
+  --background-mentioned: rgba(15, 48, 31, 0.5);
+  --background-mentioned-hover: rgba(15, 48, 31, 0.68);
+  --message-highlight-background-default: rgba(0, 195, 123, 0.15);
+  --message-highlight-background-hover: rgba(0, 195, 123, 0.22);
+
+  /* Barres de défilement */
+  --scrollbar-auto-thumb: #1f2e26;
+  --scrollbar-auto-track: transparent;
+  --scrollbar-auto-scrollbar-color-thumb: #1f2e26;
+  --scrollbar-auto-scrollbar-color-track: #050706;
+  --scrollbar-thin-thumb: #1f2e26;
+  --scrollbar-thin-track: transparent;
+
+  /* Variables internes kOka pour les bordures lumineuses */
+  --koka-mention-border: #00d294;
+  --koka-mention-glow: rgba(0, 210, 148, 0.55);
+  --koka-mention-bg: rgba(15, 48, 31, 0.56);
+  --koka-mention-bg-hover: rgba(15, 48, 31, 0.72);
+  --koka-reply-border: #00bcfe;
+  --koka-reply-glow: rgba(0, 188, 254, 0.5);
+  --koka-reply-bg: rgba(5, 47, 74, 0.48);
+}
+
+/* Laisse apparaître le fond noir profond et les halos ambiants sur l'ensemble de l'interface principale */
+.theme-dark [class*="sidebar_"]:has([class*="sidebarList_"]),
+.theme-darker [class*="sidebar_"]:has([class*="sidebarList_"]),
+.theme-midnight [class*="sidebar_"]:has([class*="sidebarList_"]),
+.theme-dark [class*="sidebar_"]:has([class*="sidebarList_"])::after,
+.theme-darker [class*="sidebar_"]:has([class*="sidebarList_"])::after,
+.theme-midnight [class*="sidebar_"]:has([class*="sidebarList_"])::after,
+.theme-dark [class*="container_"]:has(> [class*="tabBody_"]),
+.theme-darker [class*="container_"]:has(> [class*="tabBody_"]),
+.theme-midnight [class*="container_"]:has(> [class*="tabBody_"]) {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.theme-dark [class*="chat_"] > section[class*="themed_"],
+.theme-darker [class*="chat_"] > section[class*="themed_"],
+.theme-midnight [class*="chat_"] > section[class*="themed_"],
+.theme-dark [class*="title_"][class*="themed_"],
+.theme-darker [class*="title_"][class*="themed_"],
+.theme-midnight [class*="title_"][class*="themed_"] {
+  background: rgba(5, 7, 6, 0.48) !important;
+}
+
+/* Barre de la liste des serveurs : grille fine discrète (12px) et dégradé bleu → vert façon Slopstrap */
+.theme-dark nav[class*="guilds_"],
+.theme-darker nav[class*="guilds_"],
+.theme-midnight nav[class*="guilds_"] {
+  background-color: #071423 !important;
+  background-image:
+    linear-gradient(to right, rgba(203, 235, 245, 0.085) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 235, 245, 0.085) 1px, transparent 1px),
+    radial-gradient(
+      ellipse 145% 32% at 50% 0%,
+      rgba(59, 130, 246, 0.38) 0%,
+      rgba(6, 182, 212, 0.18) 48%,
+      transparent 84%
+    ),
+    radial-gradient(
+      ellipse 145% 34% at 50% 100%,
+      rgba(0, 210, 148, 0.36) 0%,
+      rgba(16, 185, 129, 0.16) 48%,
+      transparent 84%
+    ),
+    linear-gradient(
+      180deg,
+      #0b214a 0%,
+      #091b3a 24%,
+      #07192a 50%,
+      #072320 76%,
+      #083324 100%
+    ) !important;
+  background-size: 12px 12px, 12px 12px, 100% 100%, 100% 100%, 100% 100% !important;
+  background-position: 6px 6px, 6px 6px, 0 0, 0 0, 0 0 !important;
+  background-repeat: repeat, repeat, no-repeat, no-repeat, no-repeat !important;
+}
+
+.theme-dark nav[class*="guilds_"] [class*="tree_"],
+.theme-darker nav[class*="guilds_"] [class*="tree_"],
+.theme-midnight nav[class*="guilds_"] [class*="tree_"],
+.theme-dark nav[class*="guilds_"] [class*="scroller_"],
+.theme-darker nav[class*="guilds_"] [class*="scroller_"],
+.theme-midnight nav[class*="guilds_"] [class*="scroller_"],
+.theme-dark nav[class*="guilds_"] [class*="bottomRailNotifCenterButton_"]::before,
+.theme-darker nav[class*="guilds_"] [class*="bottomRailNotifCenterButton_"]::before,
+.theme-midnight nav[class*="guilds_"] [class*="bottomRailNotifCenterButton_"]::before {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Catégories de salons (même style que les rôles : gras, émeraude + trait sur la largeur restante) */
+.theme-dark [class*="wrapperCommon_"],
+.theme-darker [class*="wrapperCommon_"],
+.theme-midnight [class*="wrapperCommon_"] {
+  color: var(--koka-emerald) !important;
+}
+
+.theme-dark [class*="wrapperCommon_"] [class*="mainContent_"],
+.theme-darker [class*="wrapperCommon_"] [class*="mainContent_"],
+.theme-midnight [class*="wrapperCommon_"] [class*="mainContent_"] {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+  color: var(--koka-emerald) !important;
+}
+
+.theme-dark [class*="wrapperCommon_"] [class*="name_"],
+.theme-darker [class*="wrapperCommon_"] [class*="name_"],
+.theme-midnight [class*="wrapperCommon_"] [class*="name_"],
+.theme-dark [class*="wrapperCommon_"] [class*="name_"] *,
+.theme-darker [class*="wrapperCommon_"] [class*="name_"] *,
+.theme-midnight [class*="wrapperCommon_"] [class*="name_"] * {
+  color: var(--koka-emerald) !important;
+  font-weight: 700 !important;
+}
+
+.theme-dark [class*="wrapperCommon_"] [class*="icon_"],
+.theme-darker [class*="wrapperCommon_"] [class*="icon_"],
+.theme-midnight [class*="wrapperCommon_"] [class*="icon_"] {
+  color: var(--koka-emerald) !important;
+}
+
+.theme-dark [class*="wrapperCommon_"]:hover [class*="name_"],
+.theme-darker [class*="wrapperCommon_"]:hover [class*="name_"],
+.theme-midnight [class*="wrapperCommon_"]:hover [class*="name_"],
+.theme-dark [class*="wrapperCommon_"]:hover [class*="name_"] *,
+.theme-darker [class*="wrapperCommon_"]:hover [class*="name_"] *,
+.theme-midnight [class*="wrapperCommon_"]:hover [class*="name_"] *,
+.theme-dark [class*="wrapperCommon_"]:hover [class*="icon_"],
+.theme-darker [class*="wrapperCommon_"]:hover [class*="icon_"],
+.theme-midnight [class*="wrapperCommon_"]:hover [class*="icon_"] {
+  color: var(--koka-emerald-hover) !important;
+}
+
+.theme-dark [class*="wrapperCommon_"] [class*="mainContent_"]::after,
+.theme-darker [class*="wrapperCommon_"] [class*="mainContent_"]::after,
+.theme-midnight [class*="wrapperCommon_"] [class*="mainContent_"]::after {
+  content: "";
+  flex: 1 1 auto;
+  min-width: 10px;
+  height: 1px;
+  margin-inline: 8px 6px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 210, 148, 0.85) 0%,
+    rgba(0, 195, 123, 0.28) 100%
+  );
+  box-shadow: 0 0 6px rgba(0, 210, 148, 0.35);
+}
+
+.theme-dark [class*="wrapperCommon_"][class*="muted_"] [class*="mainContent_"]::after,
+.theme-darker [class*="wrapperCommon_"][class*="muted_"] [class*="mainContent_"]::after,
+.theme-midnight [class*="wrapperCommon_"][class*="muted_"] [class*="mainContent_"]::after {
+  opacity: 0.45;
+}
+
+/* Titres des salons non lus en vert vif lumineux et en gras */
+.theme-dark [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="name_"],
+.theme-darker [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="name_"],
+.theme-midnight [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="name_"],
+.theme-dark [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="name_"] *,
+.theme-darker [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="name_"] *,
+.theme-midnight [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="name_"] * {
+  color: var(--koka-unread) !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0 10px rgba(56, 255, 140, 0.28);
+}
+
+.theme-dark [class*="modeUnread"]:not([class*="modeSelected_"]):hover [class*="name_"],
+.theme-darker [class*="modeUnread"]:not([class*="modeSelected_"]):hover [class*="name_"],
+.theme-midnight [class*="modeUnread"]:not([class*="modeSelected_"]):hover [class*="name_"],
+.theme-dark [class*="modeUnread"]:not([class*="modeSelected_"]):hover [class*="name_"] *,
+.theme-darker [class*="modeUnread"]:not([class*="modeSelected_"]):hover [class*="name_"] *,
+.theme-midnight [class*="modeUnread"]:not([class*="modeSelected_"]):hover [class*="name_"] * {
+  color: var(--koka-unread-hover) !important;
+}
+
+.theme-dark [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="icon_"],
+.theme-darker [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="icon_"],
+.theme-midnight [class*="modeUnread"]:not([class*="modeSelected_"]) [class*="icon_"] {
+  color: var(--koka-unread) !important;
+}
+
+.theme-dark [class*="unreadImportant_"],
+.theme-darker [class*="unreadImportant_"],
+.theme-midnight [class*="unreadImportant_"] {
+  background-color: var(--koka-unread) !important;
+  box-shadow: 0 0 8px rgba(56, 255, 140, 0.65);
+}
+
+/* En-têtes de rôles dans la liste des membres (gras, émeraude, nombre + trait sur la largeur restante) */
+.theme-dark [class*="membersGroup_"],
+.theme-darker [class*="membersGroup_"],
+.theme-midnight [class*="membersGroup_"] {
+  color: var(--koka-emerald) !important;
+  font-weight: 700 !important;
+  padding-inline: 16px 12px !important;
+}
+
+.theme-dark [class*="membersGroup_"] [class*="membersGroupHeader_"],
+.theme-darker [class*="membersGroup_"] [class*="membersGroupHeader_"],
+.theme-midnight [class*="membersGroup_"] [class*="membersGroupHeader_"] {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  color: var(--koka-emerald) !important;
+  font-weight: 700 !important;
+}
+
+.theme-dark [class*="membersGroup_"] [class*="membersGroupName_"],
+.theme-darker [class*="membersGroup_"] [class*="membersGroupName_"],
+.theme-midnight [class*="membersGroup_"] [class*="membersGroupName_"] {
+  flex: 0 1 auto;
+  min-width: 0;
+  color: var(--koka-emerald) !important;
+  font-weight: 700 !important;
+}
+
+.theme-dark [class*="membersGroup_"] [class*="membersGroupHeader_"] > span:not([class*="membersGroupName_"]),
+.theme-darker [class*="membersGroup_"] [class*="membersGroupHeader_"] > span:not([class*="membersGroupName_"]),
+.theme-midnight [class*="membersGroup_"] [class*="membersGroupHeader_"] > span:not([class*="membersGroupName_"]) {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  color: var(--koka-emerald) !important;
+  font-weight: 700 !important;
+}
+
+.theme-dark [class*="membersGroup_"] [class*="membersGroupHeader_"]::after,
+.theme-darker [class*="membersGroup_"] [class*="membersGroupHeader_"]::after,
+.theme-midnight [class*="membersGroup_"] [class*="membersGroupHeader_"]::after,
+.theme-dark [class*="membersGroup_"]:not(:has([class*="membersGroupHeader_"])):not(:has([class*="memberGroupsPlaceholder_"]))::after,
+.theme-darker [class*="membersGroup_"]:not(:has([class*="membersGroupHeader_"])):not(:has([class*="memberGroupsPlaceholder_"]))::after,
+.theme-midnight [class*="membersGroup_"]:not(:has([class*="membersGroupHeader_"])):not(:has([class*="memberGroupsPlaceholder_"]))::after {
+  content: "";
+  flex: 1 1 auto;
+  min-width: 10px;
+  height: 1px;
+  margin-inline-start: 10px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 210, 148, 0.85) 0%,
+    rgba(0, 195, 123, 0.28) 100%
+  );
+  box-shadow: 0 0 6px rgba(0, 210, 148, 0.35);
+}
+
+.theme-dark [class*="membersGroup_"]:not(:has([class*="membersGroupHeader_"])):not(:has([class*="memberGroupsPlaceholder_"])),
+.theme-darker [class*="membersGroup_"]:not(:has([class*="membersGroupHeader_"])):not(:has([class*="memberGroupsPlaceholder_"])),
+.theme-midnight [class*="membersGroup_"]:not(:has([class*="membersGroupHeader_"])):not(:has([class*="memberGroupsPlaceholder_"])) {
+  display: flex;
+  align-items: center;
+}
+
+/* Surbrillance lumineuse des messages mentionnés (style Translucence, sans couper le cadrage gauche) */
+.theme-dark [class*="message_"][class*="mentioned_"],
+.theme-darker [class*="message_"][class*="mentioned_"],
+.theme-midnight [class*="message_"][class*="mentioned_"] {
+  margin-block: 6px !important;
+  margin-inline: 12px !important;
+  padding-block: 6px !important;
+  padding-inline-end: 16px !important;
+  background-color: var(--koka-mention-bg) !important;
+  border: 2px solid var(--koka-mention-border);
+  border-radius: 14px;
+  box-shadow: 0 0 13px 3px var(--koka-mention-glow);
+  transition: background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.theme-dark [class*="message_"][class*="mentioned_"]:hover,
+.theme-darker [class*="message_"][class*="mentioned_"]:hover,
+.theme-midnight [class*="message_"][class*="mentioned_"]:hover {
+  background-color: var(--koka-mention-bg-hover) !important;
+}
+
+/* Surbrillance lumineuse lors de la rédaction d'une réponse */
+.theme-dark [class*="message_"][class*="replying_"],
+.theme-darker [class*="message_"][class*="replying_"],
+.theme-midnight [class*="message_"][class*="replying_"] {
+  margin-block: 6px !important;
+  margin-inline: 12px !important;
+  padding-block: 6px !important;
+  padding-inline-end: 16px !important;
+  background-color: var(--koka-reply-bg) !important;
+  border: 2px solid var(--koka-reply-border);
+  border-radius: 14px;
+  box-shadow: 0 0 13px 3px var(--koka-reply-glow);
+}
+
+/* Masque la barre verticale jaune/bleue native de Discord */
+.theme-dark [class*="message_"][class*="mentioned_"]::before,
+.theme-darker [class*="message_"][class*="mentioned_"]::before,
+.theme-midnight [class*="message_"][class*="mentioned_"]::before,
+.theme-dark [class*="message_"][class*="replying_"]::before,
+.theme-darker [class*="message_"][class*="replying_"]::before,
+.theme-midnight [class*="message_"][class*="replying_"]::before {
+  display: none !important;
+}
+
+/* Colore le trait de liaison de réponse en accord avec la bordure */
+.theme-dark [class*="message_"][class*="mentioned_"] [class*="repliedMessage_"]::before,
+.theme-darker [class*="message_"][class*="mentioned_"] [class*="repliedMessage_"]::before,
+.theme-midnight [class*="message_"][class*="mentioned_"] [class*="repliedMessage_"]::before,
+.theme-dark [class*="message_"][class*="mentioned_"] [class*="repliedMessageClickableSpine_"],
+.theme-darker [class*="message_"][class*="mentioned_"] [class*="repliedMessageClickableSpine_"],
+.theme-midnight [class*="message_"][class*="mentioned_"] [class*="repliedMessageClickableSpine_"] {
+  border-color: var(--koka-mention-border) !important;
+}
+
+/* Marge ajustée dans les popouts étroits (boîte de réception / résultats de recherche) */
+.theme-dark [class*="messagesPopout"] [class*="message_"][class*="mentioned_"],
+.theme-darker [class*="messagesPopout"] [class*="message_"][class*="mentioned_"],
+.theme-midnight [class*="messagesPopout"] [class*="message_"][class*="mentioned_"],
+.theme-dark [class*="searchResult_"] [class*="message_"][class*="mentioned_"],
+.theme-darker [class*="searchResult_"] [class*="message_"][class*="mentioned_"],
+.theme-midnight [class*="searchResult_"] [class*="message_"][class*="mentioned_"] {
+  margin-inline: 6px !important;
+  box-shadow: 0 0 8px 2px var(--koka-mention-glow);
+}

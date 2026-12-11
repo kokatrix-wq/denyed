@@ -1,0 +1,96 @@
+/**
+ * @name Nord Polaire
+ * @author DENYED
+ * @version 1.0.0
+ * @description Palette arctique bleu-gris et givre cyan inspirée de Nord, conçue pour le confort visuel.
+ */
+
+.theme-dark,
+.theme-darker,
+.theme-midnight {
+  /* Surfaces polaires Nord */
+  --background-base-lowest: #20252f;
+  --background-base-lower: #272d38;
+  --background-base-low: #2e3440;
+  --background-surface-high: #353c4a;
+  --background-surface-higher: #3b4252;
+  --background-surface-highest: #434c5e;
+
+  --background-primary: #2e3440;
+  --background-secondary: #272d38;
+  --background-secondary-alt: #232933;
+  --background-tertiary: #20252f;
+  --background-floating: #353c4a;
+  --background-accent: #3b4a5e;
+
+  --chat-background: #2e3440;
+  --chat-background-default: #2e3440;
+  --home-background: #272d38;
+  --card-background-default: #353c4a;
+  --modal-background: #2e3440;
+  --modal-footer-background: #272d38;
+  --input-background-default: #242933;
+  --channeltextarea-background: #3b4252;
+
+  /* États et bordures givrées */
+  --background-mod-subtle: rgba(136, 192, 208, 0.07);
+  --background-mod-normal: rgba(136, 192, 208, 0.13);
+  --background-mod-strong: rgba(136, 192, 208, 0.2);
+  --background-mod-muted: rgba(216, 222, 233, 0.06);
+  --background-modifier-hover: rgba(136, 192, 208, 0.09);
+  --background-modifier-active: rgba(136, 192, 208, 0.15);
+  --background-modifier-selected: rgba(136, 192, 208, 0.2);
+  --background-modifier-accent: rgba(136, 192, 208, 0.16);
+  --border-faint: rgba(216, 222, 233, 0.06);
+  --border-subtle: rgba(136, 192, 208, 0.14);
+  --border-normal: rgba(136, 192, 208, 0.24);
+
+  /* Textes neige et ardoise */
+  --text-strong: #eceff4;
+  --text-default: #e5e9f0;
+  --text-normal: #e5e9f0;
+  --text-subtle: #b7c2d4;
+  --text-muted: #8b97ad;
+  --text-brand: #88c0d0;
+  --text-link: #8fbcbb;
+  --channels-default: #a8b4c7;
+  --channel-icon: #8895ab;
+  --interactive-text-default: #b7c2d4;
+  --interactive-text-hover: #eceff4;
+  --interactive-text-active: #88c0d0;
+  --interactive-icon-default: #b7c2d4;
+  --interactive-icon-hover: #eceff4;
+  --interactive-icon-active: #88c0d0;
+  --interactive-normal: #b7c2d4;
+  --interactive-hover: #eceff4;
+  --interactive-active: #88c0d0;
+  --interactive-muted: #5d687d;
+  --interactive-background-hover: rgba(136, 192, 208, 0.1);
+  --interactive-background-active: rgba(136, 192, 208, 0.17);
+  --interactive-background-selected: rgba(136, 192, 208, 0.22);
+
+  /* Accentuation Frost */
+  --brand-500: #5e81ac;
+  --brand-560: #52749e;
+  --brand-600: #46668f;
+  --bg-brand: #5e81ac;
+  --interactive-accent-background-hover: #6c91be;
+  --interactive-accent-background-selected: #5e81ac;
+  --interactive-accent-background-active: #4c6c94;
+
+  /* Mentions */
+  --mention-background: rgba(136, 192, 208, 0.2);
+  --mention-foreground: #88c0d0;
+  --background-mentioned: rgba(136, 192, 208, 0.12);
+  --background-mentioned-hover: rgba(136, 192, 208, 0.18);
+  --message-highlight-background-default: rgba(129, 161, 193, 0.14);
+  --message-highlight-background-hover: rgba(129, 161, 193, 0.2);
+
+  /* Barres de défilement */
+  --scrollbar-auto-thumb: #4c566a;
+  --scrollbar-auto-track: transparent;
+  --scrollbar-auto-scrollbar-color-thumb: #4c566a;
+  --scrollbar-auto-scrollbar-color-track: #272d38;
+  --scrollbar-thin-thumb: #4c566a;
+  --scrollbar-thin-track: transparent;
+}

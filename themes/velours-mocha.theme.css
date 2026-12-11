@@ -1,0 +1,96 @@
+/**
+ * @name Velours Mocha
+ * @author DENYED
+ * @version 1.0.0
+ * @description Teintes sombres veloutées aux accents mauve et saphir inspirées de Catppuccin Mocha.
+ */
+
+.theme-dark,
+.theme-darker,
+.theme-midnight {
+  /* Surfaces Mocha */
+  --background-base-lowest: #11111b;
+  --background-base-lower: #181825;
+  --background-base-low: #1e1e2e;
+  --background-surface-high: #252538;
+  --background-surface-higher: #2c2c42;
+  --background-surface-highest: #36364f;
+
+  --background-primary: #1e1e2e;
+  --background-secondary: #181825;
+  --background-secondary-alt: #141420;
+  --background-tertiary: #11111b;
+  --background-floating: #252538;
+  --background-accent: #31294a;
+
+  --chat-background: #1e1e2e;
+  --chat-background-default: #1e1e2e;
+  --home-background: #181825;
+  --card-background-default: #242436;
+  --modal-background: #1e1e2e;
+  --modal-footer-background: #181825;
+  --input-background-default: #151522;
+  --channeltextarea-background: #29293e;
+
+  /* États et bordures pastel */
+  --background-mod-subtle: rgba(203, 166, 247, 0.06);
+  --background-mod-normal: rgba(203, 166, 247, 0.12);
+  --background-mod-strong: rgba(203, 166, 247, 0.18);
+  --background-mod-muted: rgba(205, 214, 244, 0.05);
+  --background-modifier-hover: rgba(203, 166, 247, 0.08);
+  --background-modifier-active: rgba(203, 166, 247, 0.14);
+  --background-modifier-selected: rgba(203, 166, 247, 0.2);
+  --background-modifier-accent: rgba(203, 166, 247, 0.15);
+  --border-faint: rgba(205, 214, 244, 0.06);
+  --border-subtle: rgba(203, 166, 247, 0.12);
+  --border-normal: rgba(203, 166, 247, 0.22);
+
+  /* Textes doux */
+  --text-strong: #eef2ff;
+  --text-default: #cdd6f4;
+  --text-normal: #cdd6f4;
+  --text-subtle: #a6adc8;
+  --text-muted: #7f849c;
+  --text-brand: #cba6f7;
+  --text-link: #89b4fa;
+  --channels-default: #9399b2;
+  --channel-icon: #7f849c;
+  --interactive-text-default: #a6adc8;
+  --interactive-text-hover: #eef2ff;
+  --interactive-text-active: #cba6f7;
+  --interactive-icon-default: #a6adc8;
+  --interactive-icon-hover: #eef2ff;
+  --interactive-icon-active: #cba6f7;
+  --interactive-normal: #a6adc8;
+  --interactive-hover: #eef2ff;
+  --interactive-active: #cba6f7;
+  --interactive-muted: #585b70;
+  --interactive-background-hover: rgba(203, 166, 247, 0.09);
+  --interactive-background-active: rgba(203, 166, 247, 0.15);
+  --interactive-background-selected: rgba(203, 166, 247, 0.2);
+
+  /* Accentuation Mauve */
+  --brand-500: #b48ef0;
+  --brand-560: #9f75e6;
+  --brand-600: #8a5fd6;
+  --bg-brand: #b48ef0;
+  --interactive-accent-background-hover: #cba6f7;
+  --interactive-accent-background-selected: #b48ef0;
+  --interactive-accent-background-active: #9f75e6;
+
+  /* Mentions rose poudré */
+  --mention-background: rgba(245, 194, 231, 0.18);
+  --mention-foreground: #f5c2e7;
+  --background-mentioned: rgba(245, 194, 231, 0.1);
+  --background-mentioned-hover: rgba(245, 194, 231, 0.16);
+  --message-highlight-background-default: rgba(203, 166, 247, 0.13);
+  --message-highlight-background-hover: rgba(203, 166, 247, 0.19);
+
+  /* Barres de défilement */
+  --scrollbar-auto-thumb: #45475a;
+  --scrollbar-auto-track: transparent;
+  --scrollbar-auto-scrollbar-color-thumb: #45475a;
+  --scrollbar-auto-scrollbar-color-track: #181825;
+  --scrollbar-thin-thumb: #45475a;
+  --scrollbar-thin-track: transparent;
+}

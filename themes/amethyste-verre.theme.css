@@ -1,0 +1,96 @@
+/**
+ * @name Améthyste Verre
+ * @author DENYED
+ * @version 1.0.0
+ * @description Ambiance indigo et améthyste inspirée des thèmes translucides, optimisée pour DENYED.
+ */
+
+.theme-dark,
+.theme-darker,
+.theme-midnight {
+  /* Surfaces indigo profond */
+  --background-base-lowest: #0a0914;
+  --background-base-lower: #100f1f;
+  --background-base-low: #161429;
+  --background-surface-high: #1c1a33;
+  --background-surface-higher: #23203f;
+  --background-surface-highest: #2b284c;
+
+  --background-primary: #161429;
+  --background-secondary: #100f1f;
+  --background-secondary-alt: #0d0c1a;
+  --background-tertiary: #0a0914;
+  --background-floating: #1c1a33;
+  --background-accent: #2e2054;
+
+  --chat-background: #161429;
+  --chat-background-default: #161429;
+  --home-background: #100f1f;
+  --card-background-default: #1b1931;
+  --modal-background: #161429;
+  --modal-footer-background: #100f1f;
+  --input-background-default: #0e0d1c;
+  --channeltextarea-background: #201e3a;
+
+  /* États et bordures translucides */
+  --background-mod-subtle: rgba(167, 139, 250, 0.07);
+  --background-mod-normal: rgba(167, 139, 250, 0.13);
+  --background-mod-strong: rgba(167, 139, 250, 0.2);
+  --background-mod-muted: rgba(255, 255, 255, 0.05);
+  --background-modifier-hover: rgba(167, 139, 250, 0.09);
+  --background-modifier-active: rgba(167, 139, 250, 0.16);
+  --background-modifier-selected: rgba(167, 139, 250, 0.22);
+  --background-modifier-accent: rgba(167, 139, 250, 0.18);
+  --border-faint: rgba(255, 255, 255, 0.06);
+  --border-subtle: rgba(167, 139, 250, 0.14);
+  --border-normal: rgba(167, 139, 250, 0.26);
+
+  /* Textes et éléments interactifs */
+  --text-strong: #f6f4ff;
+  --text-default: #e5e1f7;
+  --text-normal: #e5e1f7;
+  --text-subtle: #a9a2c9;
+  --text-muted: #8078a6;
+  --text-brand: #c084fc;
+  --text-link: #c4b5fd;
+  --channels-default: #a29bc4;
+  --channel-icon: #867eae;
+  --interactive-text-default: #a9a2c9;
+  --interactive-text-hover: #f6f4ff;
+  --interactive-text-active: #ddd6fe;
+  --interactive-icon-default: #a9a2c9;
+  --interactive-icon-hover: #f6f4ff;
+  --interactive-icon-active: #c084fc;
+  --interactive-normal: #a9a2c9;
+  --interactive-hover: #f6f4ff;
+  --interactive-active: #ddd6fe;
+  --interactive-muted: #554e75;
+  --interactive-background-hover: rgba(167, 139, 250, 0.1);
+  --interactive-background-active: rgba(167, 139, 250, 0.18);
+  --interactive-background-selected: rgba(167, 139, 250, 0.22);
+
+  /* Accentuation lavande */
+  --brand-500: #9d6bff;
+  --brand-560: #8752f2;
+  --brand-600: #723de0;
+  --bg-brand: #9d6bff;
+  --interactive-accent-background-hover: #9d6bff;
+  --interactive-accent-background-selected: #8b5cf6;
+  --interactive-accent-background-active: #7c3aed;
+
+  /* Mentions */
+  --mention-background: rgba(167, 139, 250, 0.22);
+  --mention-foreground: #d8b4fe;
+  --background-mentioned: rgba(139, 92, 246, 0.16);
+  --background-mentioned-hover: rgba(139, 92, 246, 0.24);
+  --message-highlight-background-default: rgba(167, 139, 250, 0.14);
+  --message-highlight-background-hover: rgba(167, 139, 250, 0.2);
+
+  /* Barres de défilement */
+  --scrollbar-auto-thumb: #352f59;
+  --scrollbar-auto-track: transparent;
+  --scrollbar-auto-scrollbar-color-thumb: #352f59;
+  --scrollbar-auto-scrollbar-color-track: #100f1f;
+  --scrollbar-thin-thumb: #352f59;
+  --scrollbar-thin-track: transparent;
+}

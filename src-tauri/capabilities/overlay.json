@@ -1,0 +1,16 @@
+{
+  "identifier": "overlay",
+  "description": "Local voice indicator",
+  "windows": [
+    "overlay"
+  ],
+  "permissions": [
+    "allow-get-config",
+    "allow-get-voice-state",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-start-dragging",
+    "allow-toggle-mute",
+    "allow-toggle-deafen"
+  ]
+}
